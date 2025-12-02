@@ -1,0 +1,103 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Background dan kontainer utama */
+body {
+    background: linear-gradient(135deg, #fff7cc, #fffde6);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 50px;
+}
+
+.container {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+    padding: 30px;
+    width: 400px;
+}
+
+h1 {
+    text-align: center;
+    color: #e5ff009a;
+    margin-bottom: 20px;
+}
+
+/* Input dan tombol tambah */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #bdb54d;
+    border-radius: 10px;
+    outline: none;
+}
+
+#addBtn {
+    background-color: #d8da73;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#addBtn:hover {
+    background-color: #b19435;
+}
+
+/* Kartu tugas */
+.task-card {
+    background: #fffbe6;
+    border: 2px solid #a2ad38;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-info p {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.task-info small {
+    color: #888;
+    font-size: 12px;
+}
+
+/* Tombol edit dan hapus */
+.task-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.task-actions button {
+    background-color: #fff;
+    border: 2px solid #fff599;
+    color: #cce206;
+    padding: 5px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.task-actions button:hover {
+    background-color: #d8c65e;
+    color: white;
+}
